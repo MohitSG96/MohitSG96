@@ -1,6 +1,13 @@
 <h1 align="center">Hi 👋, I'm Mohit Goyal</h1>
 <h3 align="center">A passionate Full Stack developer from India</h3>
 
+### Featured project: [Anchorlane](https://github.com/anchor-lane/anchorlane)
+
+A self-hosted developer portal. One form creates a running service, with its pipeline, sign-in,
+dashboard and deployment. [Visit the website](https://anchor-lane.github.io)
+
+https://github.com/user-attachments/assets/72347d52-38e6-462d-861d-f3d04cb88e55
+
 - 👯 I’m looking to collaborate on **Open source contributions**
 
 - 🌱 I’m currently learning **Reverse Proxy, Caching Server, Firewall and load balancing implementation**
